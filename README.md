@@ -9,7 +9,7 @@ Arabic-first details: Arabic-Indic digits can be normalized (١٢٣ → 123), Ar
 Try the built-in sample first: open the Actor and click Start with empty input.
 https://apify.com/magnetic_taproom/subtitle-converter-cleaner
 
-Pricing: $0.01 per successfully converted user file ($10.00 per 1,000). Error rows and the built-in sample are free; platform usage is included.
+Pricing: $0.003 per successfully converted user file ($3.00 per 1,000). Error rows and the built-in sample are free; platform usage is included.
 
 #### Before
 ```srt
